@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868050",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 2,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868066",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 3,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868079",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 4,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868085",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 5,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868091",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 6,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868096",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 7,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868102",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 8,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868107",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 9,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868112",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 10,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868118",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 11,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868123",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 12,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868129",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 13,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868134",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 14,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868140",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 15,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868146",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 16,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868151",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 17,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868157",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 18,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868162",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 19,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868167",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 20,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868171",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 21,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868177",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 22,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868182",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 23,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868191",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 24,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868196",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 25,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868201",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 26,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868207",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 27,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868212",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 28,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868218",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 29,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868223",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 30,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868228",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 31,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868233",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 32,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868238",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 33,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868243",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 34,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868249",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 35,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868254",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 36,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868259",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 37,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868265",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 38,
+    "titulo": "Paréntesis",
+    "definicion": "Se utilizan para datos técnicos, fechas, siglas o información secundaria que no interrumpe el flujo principal.",
+    "ejemplo": "El COVID-19 (descubierto en 2019) cambió radicalmente nuestras vidas",
+    "categoria": "Paréntesis",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868270",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 39,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868275",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 40,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868280",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 41,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868285",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 42,
+    "titulo": "Siglas y Acrónimos",
+    "definicion": "Se utilizan paréntesis para explicar el significado completo de siglas o acrónimos.",
+    "ejemplo": "La NASA (National Aeronautics and Space Administration) lanzó una misión histórica",
+    "categoria": "Siglas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868294",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 43,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868299",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 44,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868304",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 45,
+    "titulo": "Inciso Explicativo",
+    "definicion": "Elemento sintáctico que añade información adicional entre comas, paréntesis o rayas sin alterar la estructura principal de la oración.",
+    "ejemplo": "Londres, capital del Reino Unido, tiene 9 millones de habitantes",
+    "categoria": "Conceptos básicos",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868310",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  },
+  {
+    "id": 46,
+    "titulo": "Rayas",
+    "definicion": "Se emplean para dar énfasis, introducir interrupciones o citas textuales dentro de la oración.",
+    "ejemplo": "El resultado —totalmente inesperado— sorprendió a todos los analistas",
+    "categoria": "Rayas",
+    "nivel": "intermedio",
+    "fecha_creacion": "2026-03-14T18:52:21.868315",
+    "nota_adicional": "💡 Recuerda: los incisos siempre van entre signos de puntuación"
+  },
+  {
+    "id": 47,
+    "titulo": "Siglas y Acrónimos",
+    "definicion": "Se utilizan paréntesis para explicar el significado completo de siglas o acrónimos.",
+    "ejemplo": "La NASA (National Aeronautics and Space Administration) lanzó una misión histórica",
+    "categoria": "Siglas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868321",
+    "nota_adicional": "📝 Si eliminas el inciso, la oración debe mantener sentido"
+  },
+  {
+    "id": 48,
+    "titulo": "Contexto Geográfico",
+    "definicion": "Incisos que proporcionan información sobre ubicaciones, características geográficas o datos de lugares.",
+    "ejemplo": "París, capital de Francia y ciudad del amor, es conocida como la Ciudad Luz",
+    "categoria": "Geográficos",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868326",
+    "nota_adicional": "⚠️ Máximo 2 incisos por oración para mantener claridad"
+  },
+  {
+    "id": 49,
+    "titulo": "Comas Explicativas",
+    "definicion": "Se usan para introducir información relacionada o aclaratoria que complementa el significado de la oración.",
+    "ejemplo": "El director, Sr. Rodríguez, anunció cambios importantes en la empresa",
+    "categoria": "Comas",
+    "nivel": "avanzado",
+    "fecha_creacion": "2026-03-14T18:52:21.868331",
+    "nota_adicional": "🎯 Practica con ejercicios interactivos en la sección Práctica"
+  },
+  {
+    "id": 50,
+    "titulo": "Siglas y Acrónimos",
+    "definicion": "Se utilizan paréntesis para explicar el significado completo de siglas o acrónimos.",
+    "ejemplo": "La NASA (National Aeronautics and Space Administration) lanzó una misión histórica",
+    "categoria": "Siglas",
+    "nivel": "básico",
+    "fecha_creacion": "2026-03-14T18:52:21.868337",
+    "nota_adicional": "🏆 Cada flashcard completada te da 5 puntos"
+  }
+]

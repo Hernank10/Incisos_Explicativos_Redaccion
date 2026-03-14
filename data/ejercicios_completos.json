@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "base": "El Himalaya {} alberga las montañas más altas.",
+    "inciso": "la ciudad de los canales",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la ciudad de los canales...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854415"
+  },
+  {
+    "id": 2,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "aprobada por unanimidad",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'aprobada por unanimidad...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854432"
+  },
+  {
+    "id": 3,
+    "base": "La declaración {} generó un debate nacional.",
+    "inciso": "realizado por accidente",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'realizado por accidente...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854441"
+  },
+  {
+    "id": 4,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "inesperado por todos",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inesperado por todos...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854449"
+  },
+  {
+    "id": 5,
+    "base": "La noticia {} impactó al mundo entero.",
+    "inciso": "realizado por accidente",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'realizado por accidente...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854455"
+  },
+  {
+    "id": 6,
+    "base": "Los Andes {} son la cordillera más larga de Sudamérica.",
+    "inciso": "la cordillera más larga",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la cordillera más larga...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854469"
+  },
+  {
+    "id": 7,
+    "base": "La película {} ganó varios premios.",
+    "inciso": "premio Nobel",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'premio Nobel...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854481"
+  },
+  {
+    "id": 8,
+    "base": "Machu Picchu {} es una maravilla del mundo moderno.",
+    "inciso": "el desierto más extenso",
+    "categoria": "Geográficos",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'el desierto más extenso...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854489"
+  },
+  {
+    "id": 9,
+    "base": "Venecia {} es famosa por sus canales.",
+    "inciso": "la ciudad de los canales",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la ciudad de los canales...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854495"
+  },
+  {
+    "id": 10,
+    "base": "La NASA {} lanzó una nueva misión a Marte.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854502"
+  },
+  {
+    "id": 11,
+    "base": "El Amazonas {} es el río más caudaloso del mundo.",
+    "inciso": "el más caudaloso del mundo",
+    "categoria": "Geográficos",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'el más caudaloso del mundo...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854509"
+  },
+  {
+    "id": 12,
+    "base": "La NASA {} lanzó una nueva misión a Marte.",
+    "inciso": "Organización de Estados Americanos",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "media",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de Estados Americ...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854516"
+  },
+  {
+    "id": 13,
+    "base": "Los Andes {} son la cordillera más larga de Sudamérica.",
+    "inciso": "la ciudad de los canales",
+    "categoria": "Geográficos",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'la ciudad de los canales...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854524"
+  },
+  {
+    "id": 14,
+    "base": "La OEA {} medió en el conflicto diplomático.",
+    "inciso": "Organización de Estados Americanos",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Organización de Estados Americ...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854531"
+  },
+  {
+    "id": 15,
+    "base": "La propuesta {} recibió apoyo unánime.",
+    "inciso": "inédito hasta ahora",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inédito hasta ahora...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854537"
+  },
+  {
+    "id": 16,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "dirigida por un famoso director",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'dirigida por un famoso directo...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854544"
+  },
+  {
+    "id": 17,
+    "base": "La OTAN {} celebró una cumbre extraordinaria.",
+    "inciso": "Fondo Monetario Internacional",
+    "categoria": "Siglas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'Fondo Monetario Internacional...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854552"
+  },
+  {
+    "id": 18,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "realizado por accidente",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'realizado por accidente...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854559"
+  },
+  {
+    "id": 19,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "campeón defensor",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'campeón defensor...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854565"
+  },
+  {
+    "id": 20,
+    "base": "El resultado {} sorprendió a todos los analistas.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854572"
+  },
+  {
+    "id": 21,
+    "base": "La UNESCO {} declaró patrimonio de la humanidad.",
+    "inciso": "Fondo Monetario Internacional",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Fondo Monetario Internacional...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854579"
+  },
+  {
+    "id": 22,
+    "base": "El presidente {} anunció nuevas medidas.",
+    "inciso": "campeón defensor",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'campeón defensor...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854585"
+  },
+  {
+    "id": 23,
+    "base": "El proyecto Manhattan {} desarrolló la primera bomba atómica.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854593"
+  },
+  {
+    "id": 24,
+    "base": "El Amazonas {} es el río más caudaloso del mundo.",
+    "inciso": "el más caudaloso del mundo",
+    "categoria": "Geográficos",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'el más caudaloso del mundo...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854601"
+  },
+  {
+    "id": 25,
+    "base": "La NASA {} logró llevar al hombre a la luna.",
+    "inciso": "fundada por Elon Musk",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'fundada por Elon Musk...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854611"
+  },
+  {
+    "id": 26,
+    "base": "La OTAN {} celebró una cumbre extraordinaria.",
+    "inciso": "Organización de las Naciones Unidas para la Educación",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854621"
+  },
+  {
+    "id": 27,
+    "base": "El FMI {} aprobó un nuevo préstamo.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854631"
+  },
+  {
+    "id": 28,
+    "base": "La película {} ganó varios premios.",
+    "inciso": "publicado en 2020",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'publicado en 2020...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854638"
+  },
+  {
+    "id": 29,
+    "base": "El experimento {} demostró la teoría de Einstein.",
+    "inciso": "inédito hasta ahora",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inédito hasta ahora...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854645"
+  },
+  {
+    "id": 30,
+    "base": "El profesor {} explicó la lección.",
+    "inciso": "campeón defensor",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'campeón defensor...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854651"
+  },
+  {
+    "id": 31,
+    "base": "El proyecto Manhattan {} desarrolló la primera bomba atómica.",
+    "inciso": "firmado en 1919",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'firmado en 1919...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854658"
+  },
+  {
+    "id": 32,
+    "base": "La UNESCO {} declaró patrimonio de la humanidad.",
+    "inciso": "Fondo Monetario Internacional",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Fondo Monetario Internacional...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854665"
+  },
+  {
+    "id": 33,
+    "base": "La noticia {} impactó al mundo entero.",
+    "inciso": "realizado por accidente",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'realizado por accidente...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854672"
+  },
+  {
+    "id": 34,
+    "base": "El director {} presentó su nueva obra.",
+    "inciso": "dirigida por un famoso director",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'dirigida por un famoso directo...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854679"
+  },
+  {
+    "id": 35,
+    "base": "La película {} ganó varios premios.",
+    "inciso": "capital de Francia",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'capital de Francia...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854686"
+  },
+  {
+    "id": 36,
+    "base": "El discurso {} conmovió a toda la audiencia.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854692"
+  },
+  {
+    "id": 37,
+    "base": "La NASA {} logró llevar al hombre a la luna.",
+    "inciso": "firmado en 1919",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'firmado en 1919...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854699"
+  },
+  {
+    "id": 38,
+    "base": "El CERN {} anunció un descubrimiento importante.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854706"
+  },
+  {
+    "id": 39,
+    "base": "El proyecto Manhattan {} desarrolló la primera bomba atómica.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854713"
+  },
+  {
+    "id": 40,
+    "base": "El hallazgo {} fue publicado en Nature.",
+    "inciso": "revelador para la comunidad científica",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'revelador para la comunidad ci...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854720"
+  },
+  {
+    "id": 41,
+    "base": "La ONU {} convocó a una asamblea general.",
+    "inciso": "Organización de las Naciones Unidas para la Educación",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854731"
+  },
+  {
+    "id": 42,
+    "base": "París {} es conocida como la Ciudad Luz.",
+    "inciso": "el más caudaloso del mundo",
+    "categoria": "Geográficos",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'el más caudaloso del mundo...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854739"
+  },
+  {
+    "id": 43,
+    "base": "El hallazgo {} fue publicado en Nature.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854748"
+  },
+  {
+    "id": 44,
+    "base": "El FMI {} aprobó un nuevo préstamo.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854756"
+  },
+  {
+    "id": 45,
+    "base": "La Patagonia {} ofrece paisajes espectaculares.",
+    "inciso": "la cadena montañosa más alta",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la cadena montañosa más alta...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854763"
+  },
+  {
+    "id": 46,
+    "base": "El Nilo {} es el río más largo de África.",
+    "inciso": "región austral de Argentina",
+    "categoria": "Geográficos",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'región austral de Argentina...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854776"
+  },
+  {
+    "id": 47,
+    "base": "La empresa Tesla {} lidera la industria de vehículos eléctricos.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854783"
+  },
+  {
+    "id": 48,
+    "base": "La OEA {} medió en el conflicto diplomático.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Siglas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854790"
+  },
+  {
+    "id": 49,
+    "base": "La OTAN {} celebró una cumbre extraordinaria.",
+    "inciso": "Conseil Européen pour la Recherche Nucléaire",
+    "categoria": "Siglas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'Conseil Européen pour la Reche...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854797"
+  },
+  {
+    "id": 50,
+    "base": "La OMS {} declaró la emergencia sanitaria global.",
+    "inciso": "National Aeronautics and Space Administration",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'National Aeronautics and Space...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854804"
+  },
+  {
+    "id": 51,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854811"
+  },
+  {
+    "id": 52,
+    "base": "La propuesta {} recibió apoyo unánime.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854818"
+  },
+  {
+    "id": 53,
+    "base": "El descubrimiento {} cambió el rumbo de la ciencia.",
+    "inciso": "evitado por segundos",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'evitado por segundos...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854825"
+  },
+  {
+    "id": 54,
+    "base": "La Patagonia {} ofrece paisajes espectaculares.",
+    "inciso": "el desierto más extenso",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'el desierto más extenso...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854832"
+  },
+  {
+    "id": 55,
+    "base": "El CERN {} anunció un descubrimiento importante.",
+    "inciso": "Organización de las Naciones Unidas para la Educación",
+    "categoria": "Siglas",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854840"
+  },
+  {
+    "id": 56,
+    "base": "La NASA {} lanzó una nueva misión a Marte.",
+    "inciso": "Fondo Monetario Internacional",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Fondo Monetario Internacional...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854847"
+  },
+  {
+    "id": 57,
+    "base": "La FIFA {} organiza el mundial de fútbol.",
+    "inciso": "Organización Mundial de la Salud",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "media",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización Mundial de la Sal...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854854"
+  },
+  {
+    "id": 58,
+    "base": "La empresa Tesla {} lidera la industria de vehículos eléctricos.",
+    "inciso": "fundada por Elon Musk",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'fundada por Elon Musk...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854865"
+  },
+  {
+    "id": 59,
+    "base": "El resultado {} sorprendió a todos los analistas.",
+    "inciso": "inédito hasta ahora",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inédito hasta ahora...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854871"
+  },
+  {
+    "id": 60,
+    "base": "El equipo {} ganó el campeonato.",
+    "inciso": "electo democráticamente",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'electo democráticamente...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854878"
+  },
+  {
+    "id": 61,
+    "base": "El científico {} descubrió una nueva especie.",
+    "inciso": "escrita por Cervantes",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'escrita por Cervantes...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854884"
+  },
+  {
+    "id": 62,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "premio Nobel",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'premio Nobel...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854891"
+  },
+  {
+    "id": 63,
+    "base": "El museo del Louvre {} alberga la Mona Lisa.",
+    "inciso": "descubierto en 2019",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'descubierto en 2019...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854897"
+  },
+  {
+    "id": 64,
+    "base": "La obra {} fue escrita en el siglo XIX.",
+    "inciso": "electo democráticamente",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'electo democráticamente...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854904"
+  },
+  {
+    "id": 65,
+    "base": "El Himalaya {} alberga las montañas más altas.",
+    "inciso": "la cordillera más larga",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la cordillera más larga...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854914"
+  },
+  {
+    "id": 66,
+    "base": "El discurso {} conmovió a toda la audiencia.",
+    "inciso": "inesperado por todos",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inesperado por todos...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854922"
+  },
+  {
+    "id": 67,
+    "base": "La declaración {} generó un debate nacional.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854930"
+  },
+  {
+    "id": 68,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "realizado por accidente",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'realizado por accidente...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854937"
+  },
+  {
+    "id": 69,
+    "base": "El equipo {} ganó el campeonato.",
+    "inciso": "capital de Francia",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'capital de Francia...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854965"
+  },
+  {
+    "id": 70,
+    "base": "La OEA {} medió en el conflicto diplomático.",
+    "inciso": "Organización del Tratado del Atlántico Norte",
+    "categoria": "Siglas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'Organización del Tratado del A...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854974"
+  },
+  {
+    "id": 71,
+    "base": "El COVID-19 {} cambió radicalmente el mundo.",
+    "inciso": "Organización Mundial de la Salud",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización Mundial de la Sal...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854981"
+  },
+  {
+    "id": 72,
+    "base": "La OEA {} medió en el conflicto diplomático.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854989"
+  },
+  {
+    "id": 73,
+    "base": "La NASA {} lanzó una nueva misión a Marte.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.854996"
+  },
+  {
+    "id": 74,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "tomada tras largas deliberaciones",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'tomada tras largas deliberacio...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855006"
+  },
+  {
+    "id": 75,
+    "base": "El Nilo {} es el río más largo de África.",
+    "inciso": "la cadena montañosa más alta",
+    "categoria": "Geográficos",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'la cadena montañosa más alta...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855017"
+  },
+  {
+    "id": 76,
+    "base": "La ONU {} fue fundada después de la Segunda Guerra Mundial.",
+    "inciso": "fundada por Elon Musk",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'fundada por Elon Musk...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855023"
+  },
+  {
+    "id": 77,
+    "base": "El FMI {} aprobó un nuevo préstamo.",
+    "inciso": "Fédération Internationale de Football Association",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Fédération Internationale de F...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855032"
+  },
+  {
+    "id": 78,
+    "base": "La ONU {} fue fundada después de la Segunda Guerra Mundial.",
+    "inciso": "descubierto en 2019",
+    "categoria": "Paréntesis",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'descubierto en 2019...'",
+      "Categoría: Paréntesis"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855040"
+  },
+  {
+    "id": 79,
+    "base": "La obra {} fue escrita en el siglo XIX.",
+    "inciso": "capital de Francia",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'capital de Francia...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855047"
+  },
+  {
+    "id": 80,
+    "base": "La FIFA {} anunció cambios en las reglas del fútbol.",
+    "inciso": "Conseil Européen pour la Recherche Nucléaire",
+    "categoria": "Siglas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'Conseil Européen pour la Reche...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855053"
+  },
+  {
+    "id": 81,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "electo democráticamente",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'electo democráticamente...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855060"
+  },
+  {
+    "id": 82,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "premio Nobel",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'premio Nobel...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855066"
+  },
+  {
+    "id": 83,
+    "base": "El experimento {} demostró la teoría de Einstein.",
+    "inciso": "tomada tras largas deliberaciones",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'tomada tras largas deliberacio...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855073"
+  },
+  {
+    "id": 84,
+    "base": "La OMS {} recomienda vacunarse anualmente.",
+    "inciso": "Organización Mundial del Comercio",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización Mundial del Comer...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855080"
+  },
+  {
+    "id": 85,
+    "base": "El CERN {} anunció un descubrimiento importante.",
+    "inciso": "Organización de Estados Americanos",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "media",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de Estados Americ...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855090"
+  },
+  {
+    "id": 86,
+    "base": "El presidente {} anunció nuevas medidas.",
+    "inciso": "premio Nobel",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'premio Nobel...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855096"
+  },
+  {
+    "id": 87,
+    "base": "La NASA {} lanzó una nueva misión a Marte.",
+    "inciso": "Organización de las Naciones Unidas",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización de las Naciones U...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855103"
+  },
+  {
+    "id": 88,
+    "base": "El Sahara {} es el desierto cálido más grande.",
+    "inciso": "la cordillera más larga",
+    "categoria": "Geográficos",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'la cordillera más larga...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855110"
+  },
+  {
+    "id": 89,
+    "base": "La ciudad {} es famosa por su arquitectura.",
+    "inciso": "escrita por Cervantes",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'escrita por Cervantes...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855117"
+  },
+  {
+    "id": 90,
+    "base": "Machu Picchu {} es una maravilla del mundo moderno.",
+    "inciso": "la cordillera más larga",
+    "categoria": "Geográficos",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'la cordillera más larga...'",
+      "Categoría: Geográficos"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855124"
+  },
+  {
+    "id": 91,
+    "base": "La OMS {} recomienda vacunarse anualmente.",
+    "inciso": "Organización Mundial de la Salud",
+    "categoria": "Siglas",
+    "puntuacion": "paréntesis",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa paréntesis para separar el inciso",
+      "El inciso es: 'Organización Mundial de la Sal...'",
+      "Categoría: Siglas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855131"
+  },
+  {
+    "id": 92,
+    "base": "La decisión {} fue controversial en la opinión pública.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855141"
+  },
+  {
+    "id": 93,
+    "base": "El accidente {} evitó una tragedia mayor.",
+    "inciso": "tomada tras largas deliberaciones",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'tomada tras largas deliberacio...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855148"
+  },
+  {
+    "id": 94,
+    "base": "El discurso {} conmovió a toda la audiencia.",
+    "inciso": "pronunciado con pasión",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "difícil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'pronunciado con pasión...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855156"
+  },
+  {
+    "id": 95,
+    "base": "El libro {} fue un bestseller.",
+    "inciso": "dirigida por un famoso director",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'dirigida por un famoso directo...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855166"
+  },
+  {
+    "id": 96,
+    "base": "El experimento {} demostró la teoría de Einstein.",
+    "inciso": "inédito hasta ahora",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "media",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'inédito hasta ahora...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855173"
+  },
+  {
+    "id": 97,
+    "base": "El descubrimiento {} cambió el rumbo de la ciencia.",
+    "inciso": "controvertido pero necesario",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'controvertido pero necesario...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855181"
+  },
+  {
+    "id": 98,
+    "base": "El hallazgo {} fue publicado en Nature.",
+    "inciso": "evitado por segundos",
+    "categoria": "Rayas",
+    "puntuacion": "rayas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa rayas para separar el inciso",
+      "El inciso es: 'evitado por segundos...'",
+      "Categoría: Rayas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855188"
+  },
+  {
+    "id": 99,
+    "base": "El director {} presentó su nueva obra.",
+    "inciso": "dirigida por un famoso director",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'dirigida por un famoso directo...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855194"
+  },
+  {
+    "id": 100,
+    "base": "La empresa {} lanzó un producto innovador.",
+    "inciso": "capital de Francia",
+    "categoria": "Comas",
+    "puntuacion": "comas",
+    "dificultad": "fácil",
+    "pistas": [
+      "Usa comas para separar el inciso",
+      "El inciso es: 'capital de Francia...'",
+      "Categoría: Comas"
+    ],
+    "fecha_creacion": "2026-03-14T18:52:21.855200"
+  }
+]

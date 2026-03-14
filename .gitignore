@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Flask
+instance/
+.webassets-cache
+.env
+.flaskenv
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de datos (opcional - si no quieres subir los datos iniciales)
+# data/*.json
+# !data/ejercicios_completos.json
+# !data/flashcards.json
+
+# Archivos de entorno
+.env
+.venv
+environments/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de respaldo
+*.bak
+*.backup
+
+# Archivos de log
+*.log
+logs/
